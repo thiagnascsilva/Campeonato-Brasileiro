@@ -43,7 +43,7 @@ footer.autor a:hover{text-decoration:underline}
 <p>A força de cada time é medida por um rating Elo próprio, com valores iniciais definidos para este modelo. Em 2026, o rating inicial também foi ajustado pelo valor de mercado do elenco. O modelo foi calibrado com os jogos de 2026, e o rating de cada time ao fim de uma temporada é o ponto de partida da temporada seguinte. Em cada jogo, as probabilidades de vitória, empate e derrota são calculadas a partir do rating Elo dos dois times, com um bônus para o time que joga em casa.</p>
 
 <h2>Simulação</h2>
-<p>Em cada simulação, a força de cada time segue uma distribuição normal centrada no seu rating. O desvio-padrão dessa distribuição diminui ao longo do campeonato, refletindo a menor incerteza à medida que os jogos acontecem. Os jogos restantes são simulados com placar, gerado por uma distribuição de Poisson, o que permite aplicar os critérios de desempate: pontos, vitórias, saldo de gols e gols marcados. Os jogos já disputados entram com o resultado real.</p>
+<p>Em cada simulação, a força de cada time segue uma distribuição normal centrada no seu rating. O desvio-padrão dessa distribuição diminui ao longo do campeonato, refletindo a menor incerteza à medida que os jogos acontecem. Os jogos restantes são simulados com placar, gerado por uma distribuição de Poisson, o que permite aplicar os critérios de desempate do regulamento: pontos, vitórias, saldo de gols, gols marcados e confronto direto. Quando ainda há empate, vale a ordem da classificação oficial ou, na falta dela, um sorteio. Os jogos já disputados entram com o resultado real.</p>
 </div>
 <footer class="autor">
 Feito por <strong>Thiago Nascimento da Silva</strong>, doutor em Lógica.<br>
