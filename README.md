@@ -21,9 +21,9 @@ A explicação completa está na página [Como funciona o modelo](https://thiagn
 
 Este repositório contém só o site já gerado, na pasta [`docs/`](docs/), publicado pelo GitHub Pages. As páginas são HTML estático, com os dados das simulações embutidos. O modelo e as simulações rodam fora daqui, e a cada rodada as páginas são geradas de novo e publicadas.
 
-## Contato
+## Autor e contato
 
-Disponível para projetos de análise de dados e modelagem estatística.
+Feito por **Thiago Nascimento da Silva**. Disponível para projetos de análise de dados e modelagem estatística.
 
 - E-mail: [tns.dados@gmail.com](mailto:tns.dados@gmail.com)
 - LinkedIn: [linkedin.com/in/thiagnascsilva](https://www.linkedin.com/in/thiagnascsilva/)
