@@ -1,0 +1,4 @@
+# Só o site (docs/) vai para o GitHub; scripts e dados brutos ficam apenas no computador
+/*
+!/docs/
+!/.gitignore

@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Como funciona o modelo · Brasileirão 2027</title>
+<style>
+:root{--bg:#f6f7f4;--card:#fff;--ink:#1c2420;--muted:#66706a;--line:#e2e5df;--green:#0f7a45}
+@media (prefers-color-scheme:dark){:root{--bg:#111513;--card:#1a201d;--ink:#e8ece9;--muted:#9aa39d;--line:#2a322e;--green:#3ccf86}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+main{max-width:720px;margin:0 auto;padding:24px 16px 48px}
+h1{font-size:26px;line-height:1.2;margin:8px 0 4px}
+.sub{color:var(--muted);margin:0 0 16px}
+a{color:var(--green)}
+.back{font-size:14px;text-decoration:none}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:4px 20px;margin-top:16px}
+h2{font-size:17px;margin:18px 0 4px}
+p{margin:0 0 16px}
+</style>
+</head>
+<body>
+<main>
+<a class="back" href="index.html">‹ Voltar às probabilidades</a>
+<h1>Como funciona o modelo</h1>
+<p class="sub">Brasileirão 2027 · 1.000.000 de simulações por rodada</p>
+
+<div class="card">
+<h2>Rating</h2>
+<p>A força de cada time é medida por um rating Elo próprio, com valores iniciais definidos para este modelo. O modelo foi calibrado com os jogos de 2026, e o rating de cada time ao fim de uma temporada é o ponto de partida da temporada seguinte. Em cada jogo, as probabilidades de vitória, empate e derrota são calculadas a partir do rating Elo dos dois times, com um bônus para o time que joga em casa.</p>
+
+<h2>Simulação</h2>
+<p>Em cada simulação, a força de cada time segue uma distribuição normal centrada no seu rating. O desvio-padrão dessa distribuição diminui ao longo do campeonato, refletindo a menor incerteza à medida que os jogos acontecem. Os jogos restantes são simulados com placar, gerado por uma distribuição de Poisson, o que permite aplicar os critérios de desempate: pontos, vitórias, saldo de gols e gols marcados. Os jogos já disputados entram com o resultado real.</p>
+</div>
+</main>
+</body>
+</html>
