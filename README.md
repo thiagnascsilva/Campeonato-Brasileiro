@@ -23,7 +23,7 @@ Este repositório contém só o site já gerado, na pasta [`docs/`](docs/), publ
 
 ## Autor e contato
 
-Feito por **Thiago Nascimento da Silva**. Disponível para projetos de análise de dados e modelagem estatística.
+Feito por **Thiago Nascimento da Silva**, doutor em Lógica. Disponível para projetos de análise de dados e modelagem estatística.
 
 - E-mail: [tns.dados@gmail.com](mailto:tns.dados@gmail.com)
 - LinkedIn: [linkedin.com/in/thiagnascsilva](https://www.linkedin.com/in/thiagnascsilva/)
